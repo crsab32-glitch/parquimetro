@@ -1,0 +1,71 @@
+
+
+.montserrat {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  
+}
+
+
+body{
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url(/parquimetro.png); 
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    label{
+        font-size: 18px;
+        color: #1a1919;
+        margin-bottom: 10px;
+        font-family: "Montserrat", sans-serif;
+    } 
+}
+
+p{
+    font-size: 18px;
+    color: #1a1919;
+    margin-bottom: 20px;
+    font-family: "Montserrat", sans-serif;
+}
+h1{
+    font-size: 30px;
+    color: #1a1919;
+    margin-bottom: 20px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.container{
+
+    width: 420px;
+    padding: 30px 40px;
+    background: white;
+    box-shadow: 0 15px 25px rgba(241, 240, 240, 0.5);
+    border-radius: 10px;
+    color: #0f0101;
+    border: 1px solid #cf1212;
+}
+
+    input{
+        width: 70%;
+        padding: 10px;
+        
+    }
+button{
+    width: 70%;
+    padding: 10px;
+    background: #cf1212;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+}
+#resultado{
+    margin-top: 20px;
+    font-size: 18px;
+    color: #1a1919;
+    font-family: "Montserrat", sans-serif;
+}
